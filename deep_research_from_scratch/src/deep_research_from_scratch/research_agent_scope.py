@@ -23,7 +23,7 @@ from deep_research_from_scratch.state_scope import AgentState, ClarifyWithUser, 
 # ===== UTILITY FUNCTIONS =====
 
 def get_today_str() -> str:
-    """Get current date in a human-readable format."""
+    """Get current date in a human-readable format. """
     return datetime.now().strftime("%a %b %-d, %Y")
 
 # ===== CONFIGURATION =====
